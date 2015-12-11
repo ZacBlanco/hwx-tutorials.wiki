@@ -4,9 +4,9 @@ Technology advances fast. We want to stay on-pace with the rate at which HDP/HDF
 
 I want to outline a few cases for updating the tutorials for newer versions of HDP, and how to handle them.
 
-- [Tutorial does not need to be changed](1)
-- [Tutorial needs only a few updates](1)
-- [Tutorial needs major overhaul](1)
+- [Tutorial does not need to be changed]()
+- [Tutorial needs only a few updates]()
+- [Tutorial needs major overhaul]()
 
 ### Case: Tutorial does not need to be changed
 
