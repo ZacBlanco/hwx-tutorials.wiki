@@ -11,3 +11,10 @@ If you would like to contribute a tutorial, fix an issue, or update a tutorial f
 - [Contributing Fixes to Tutorials (Committers)](https://github.com/ZacBlanco/hwx-tutorials/wiki/Contributing-Fixes-to-Tutorials-(Committers))
 - [Guide to Updating a Tutorial for New Versions](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions)
 - [Guide to Importing Tutorials](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Importing-Tutorials)
+
+## Converting Tutorial
+
+Frequently we will need to convert tutorials between HTML and Markdown. See below for guides for converting the different types of tutorials.
+
+- [Converting From HTML to Markdown]()
+- [Converting from Markdown to HTML]()
