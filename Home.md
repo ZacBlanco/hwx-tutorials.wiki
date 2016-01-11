@@ -12,6 +12,13 @@ If you would like to contribute a tutorial, fix an issue, or update a tutorial f
 - [Guide to Updating a Tutorial for New Versions](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions)
 - [Guide to Importing Tutorials](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Importing-Tutorials)
 
+## Issues with Tutorials
+
+If a tutorial doesn't seem to be working for you, or you think that it might be broken, head over to [Hortonworks Community Connection](https://community.hortonworks.com/spaces/81/sandbox-track.html?type=question) and ask a question. There are plenty of people there willing to lend a helping hand!
+
+If you are certain there is an issue with the tutorial, please create an issue on the repository here and we will do our best to resolve it!
+
+
 ## Converting Tutorials
 
 Frequently we will need to convert tutorials between HTML and Markdown. See below for guides for converting the different types of tutorials.
