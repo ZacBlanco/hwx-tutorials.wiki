@@ -61,3 +61,5 @@ Finally you'll need to open up the tutorial's markdown document and use the find
 
 Once that's done you've finished! Congrats you've imported a tutorial.
 
+
+Now you'll just need to commit all of your changes and submit a pull request.
