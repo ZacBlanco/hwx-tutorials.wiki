@@ -13,7 +13,6 @@ If you would like to contribute a tutorial, fix an issue, or update a tutorial f
 - [Contributing Fixes to Tutorials (Committers)](https://github.com/ZacBlanco/hwx-tutorials/wiki/Contributing-Fixes-to-Tutorials-(Committers))
 - [Guide to Updating a Tutorial for New Versions](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions)
 - [Guide to Importing Tutorials](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Importing-Tutorials)
-
 - [**Checklist for Contributions**](https://github.com/ZacBlanco/hwx-tutorials/wiki/Checklist-for-Tutorial-Updates)
 
 ## Issues with Tutorials
