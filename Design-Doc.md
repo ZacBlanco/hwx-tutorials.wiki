@@ -36,7 +36,7 @@ Consider a few things and discuss
 *   Will the repository be public or private? Best way to encourage users to contribute?
 *   We want them on our site - but GitHub makes contributions very, very convenient.
 *   Do we recycle the “hortonworks/hadoop-tutorials” repository?
-*   Or should we start fresh and leave that one in-tact...thinking “hortonworks/hdp-tutorials” instead maybe?
+*   Or should we start fresh and leave that one in-tact...thinking “hortonworks/tutorials” instead maybe?
 *   Other thoughts/ideas?
 
 * * *
@@ -112,9 +112,10 @@ Tutorials should be written using the same guidelines outlined in the doc found 
 
 ### <a id="h.l226och2aqnh" name="h.l226och2aqnh"></a>Format
 
-Basically each - new - tutorial should have at least four main parts to it:
+Basically each - new - tutorial should have at least five main parts to it:
 
 *   Introduction
+*   Pre-Requisites
 *   Concepts
 *   Procedure
 *   Appendices
