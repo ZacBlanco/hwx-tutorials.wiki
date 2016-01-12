@@ -32,6 +32,10 @@ The assets folder will contain all media (images, videos, files, etc...) that w
 
 Another thing that we can consider is adding sections specifically for partners/community so that we users know which one we have made, and possible ones that other users have contributed as well. So under each HDP version folder we could have 3 different folder - hortonworks, partners, community.
 
+#### HDP vs. HDF
+
+After putting thought into this issue, I feel it is best suited to leave this repository organized by HDP release. Tutorials that utilize HDF should mention the version of HDF with which a tutorial is compatible. I feel it will keep the repository simpler. I would also like to believe that certain version of HDF will be released near or around HDP releases - so that each HDP release will at least coincide with one or more  HDF releases
+
 That being said, tutorials will be written in [Markdown](https://www.google.com/url?q=https://daringfireball.net/projects/markdown/&sa=D&ust=1452531853765000&usg=AFQjCNHSecP_CktQ4lwYBAL8fOWhN5hVtg). Markdown will make formatting much easier. It is very easy to learn and provides a quick way of creating content. This also explains the .md file extension from above.
 
 Also in the name of directory structuring and usability, I think that every semi-major release  (i.e. HDP 2.0, 2.1, 2.2, and 2.3 would all generally be considered semi-major releases) we should create a directory in the archives for it. We should copy all of the current tutorials to the one in the archives directory. Then from there determine which tutorials should be updated or not, and only after it is determined they will be updated, or do not need to be updated, will copy them once again back to the current directory
