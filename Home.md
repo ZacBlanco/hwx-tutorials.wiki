@@ -27,5 +27,5 @@ If you are certain there is an issue with the tutorial, please create an issue o
 
 Frequently we will need to convert tutorials between HTML and Markdown. See below for guides for converting the different types of tutorials.
 
-- [Converting From HTML to Markdown]()
+- [Converting From HTML to Markdown](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Importing-Tutorials)
 - [Converting from Markdown to HTML]()
