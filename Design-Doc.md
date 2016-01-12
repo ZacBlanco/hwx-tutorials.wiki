@@ -141,3 +141,9 @@ I also wanted to note in terms of images - that we should come up with a simple 
 Thus for example, the 15th image of tutorial that might be working with the zeppelin ambari view would be titled 15_ambari_zeppelin_view.png or something similar as such.
 
 ### <a id="h.dbqdh38a5l5z" name="h.dbqdh38a5l5z"></a>Data
+
+We can also use this repository to curate datasets for our users to sift through and upload to their sandbox. This can be useful for providing a one-stop place for users to really get started with Hadoop.
+
+#### Ideas
+
+We can attempt to upload smaller datasets to the repo so that they are “just there”. But another option would be to use some S3 storage space (or something similar) to host datasets. Then using the repository we can just link all datasets there and users can browse and search through them.
