@@ -57,12 +57,35 @@ Congratulations you've now finished the tutorial!
 - C
 ```
 
-## Reference
+##  Quick Markdown Reference
 
-Images should be linked and named appropriately
+| Type | Markdown | Rendered |
+|:----:|:--------:|:--------:|
+|image| `![image_name](/assets/{version}/{tutorial-name}/00_image_name.png)`| {Image} |
+| bold| `**bold text**`| **bold text** |
+| italics | `_italicized_` | _italicized_ |
 
-> `![Image of Ambari](/assets/2-3/my-tutorial/01_image_in_ambari.png)`
+#### Headings
 
+`# H1`
+
+# H1
+
+`# H2`
+
+## H2
+
+`### H3`
+
+### H3
+
+`##### H4`
+
+#### H4
+
+`##### H5`
+
+##### H5
 
 
 
