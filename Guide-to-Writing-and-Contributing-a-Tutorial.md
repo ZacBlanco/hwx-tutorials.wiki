@@ -1,10 +1,12 @@
 In writing a tutorial we need to follow a specific format. This will ensure that the content here is great and can be used by all of the community
 
-We require at minimum these 3 sections: 
+We require at minimum these 5 sections: 
 
 - Introduction
+- Pre-Requisites
 - Concepts
 - Procedure
+- Appendix/Further Reading
 
 The tutorials themselves should all contain images within the their own `/assets/{version}/{name}` folder. If any datasets hosted on different sites are used, it should be linked in the `/data` folder.
 
@@ -16,6 +18,8 @@ See below for a basic tutorial template:
 # {TUTORIAL_TITLE_HERE}
 
 {Introductory Paragraph}
+
+## Pre-Requisites
 
 ## Outline
 
@@ -32,15 +36,15 @@ A few paragraphs about the technology used in the tutorial - possible real world
 
 The steps to actually complete the tutorial
 
-## Step 1
+### Step 1
 
 Do this
 
-## Step 2
+### Step 2
 
 Do that
 
-# Step 3
+### Step 3
 
 etc...
 
