@@ -57,6 +57,12 @@ Congratulations you've now finished the tutorial!
 - C
 ```
 
+## Reference
+
+Images should be linked and named appropriately
+
+> `![Image of Ambari](/assets/2-3/my-tutorial/01_image_in_ambari.png)`
+
 
 
 
