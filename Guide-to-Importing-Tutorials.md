@@ -51,7 +51,7 @@ You can continuously do this for other tags which might still be present.
 
 There is a bit of manual labor here, but with the help of Brackets and regex it usually only takes 5-10 minutes to clean everything up to make well-formatted markdown.
 
-## Step 4 - Copy the Images
+### Step 4 - Copy the Images
 
 This part is somewhat of a nuisance, but should not take long. Make sure you've committed the rest of your work and open up the tutorial on this GitHub repo. Copy the HTML the same way we did before (Except this time from the github site), then use the `util` folder and open up the `importer.html` page. Paste the HTML you just copied into this page. 
 
