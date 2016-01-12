@@ -18,15 +18,15 @@ A few paragraphs about the technology used in the tutorial - possible real world
 
 The steps to actually complete the tutorial
 
-## Step 1
+### Step 1
 
 Do this
 
-## Step 2
+### Step 2
 
 Do that
 
-# Step 3
+### Step 3
 
 etc...
 
