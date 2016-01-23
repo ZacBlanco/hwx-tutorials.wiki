@@ -18,7 +18,9 @@ Also make sure to **close** any related issues after merging the pull request. W
 
 ## Guidelines to Committing your own Updates
 
-Contributing any fix or update **requires** that an issue be opened. Even if it is a small typo. It is required that an issue be created for any tutorial updates.
+Contributing any larger fix or update **requires** that an issue be opened. It is required that an issue be created for any tutorial updates. This will help to document changes to tutorials
+
+Smaller updates can be made without creating issues.
 
 To contribute any change you should make sure that you follow these steps:
 
