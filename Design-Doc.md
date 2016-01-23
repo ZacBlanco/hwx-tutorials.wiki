@@ -22,6 +22,18 @@
 
 We want to use GitHub because it provides us with a clean and centralized way to collaborate on tutorials together.
 
+The repository has one "master" branch - this branch will simply just hold the utilities (import, export, etc..) that we can use to move tutorials around.
+
+There will then be two other branches
+
+- hdp
+- hdf
+
+
+These branches will hold the latest tutorials which are working with the latest supported version of HDP/HDF respectively. When the time comes for a new release, a branch for the older version should be created. That is if HDP 2.4 is released, and HDP 2.3 doesn't already have a branch made for it, then the HDP 2.3 branch should be created. All tutorial updates which have to do with HDP 2.3 should now be on this new branch
+
+Any tutorials which become deprecated by a new release should be deleted from the main HDP/HDF branches.
+
 The location in the root directory will contain information about the most current HDP version which we have tutorials for, the rest of the HDP versions that are supported, and possibly a list of tutorials for the HDP version. The README that goes alongside each tutorials directory should contain information about each tutorial that is contained inside the directory.
 
 Tutorials will be contained within their own directories that correspond to the name of the tutorial. I.e tutorial name = “social media analytics”, then the tutorial must be contained within the directory /tutorials/social-media-analytics/. Inside of the tutorial’s directory there should be a single file. The file should follow the exact same naming scheme as the directory. Thus in our example we would call it social-media-analytics.md. This also allows us room to “section” out tutorials. We could label them with suffixes, “-1”, “-2”, etc..
