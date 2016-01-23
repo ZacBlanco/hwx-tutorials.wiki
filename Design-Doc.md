@@ -29,16 +29,11 @@ There will then be two other branches
 - hdp
 - hdf
 
-
 These branches will hold the latest tutorials which are working with the latest supported version of HDP/HDF respectively. When the time comes for a new release, a branch for the older version should be created. That is if HDP 2.4 is released, and HDP 2.3 doesn't already have a branch made for it, then the HDP 2.3 branch should be created. All tutorial updates which have to do with HDP 2.3 should now be on this new branch
 
 Any tutorials which become deprecated by a new release should be deleted from the main HDP/HDF branches.
 
 The location in the root directory will contain information about the most current HDP version which we have tutorials for, the rest of the HDP versions that are supported, and possibly a list of tutorials for the HDP version. The README that goes alongside each tutorials directory should contain information about each tutorial that is contained inside the directory.
-
-Tutorials will be contained within their own directories that correspond to the name of the tutorial. I.e tutorial name = “social media analytics”, then the tutorial must be contained within the directory /tutorials/social-media-analytics/. Inside of the tutorial’s directory there should be a single file. The file should follow the exact same naming scheme as the directory. Thus in our example we would call it social-media-analytics.md. This also allows us room to “section” out tutorials. We could label them with suffixes, “-1”, “-2”, etc..
-
-The assets folder will contain all media (images, videos, files, etc...) that will be included and referenced from within the tutorial.
 
 #### Partners and Community Tutorials
 
@@ -47,6 +42,11 @@ Another thing that we can consider is adding sections specifically for partners/
 #### HDP vs. HDF
 
 After putting thought into this issue, I feel it is best suited to leave this repository organized by HDP release. Tutorials that utilize HDF should mention the version of HDF with which a tutorial is compatible. I feel it will keep the repository simpler. I would also like to believe that certain version of HDF will be released near or around HDP releases - so that each HDP release will at least coincide with one or more  HDF releases
+
+
+Tutorials will be contained within their own directories that correspond to the name of the tutorial. I.e tutorial name = “social media analytics”, then the tutorial must be contained within the directory /tutorials/hortonworks/social-media-analytics/. Inside of the tutorial’s directory there should be a single file or set of files with a numbered suffix. The file(s) should follow a naming scheme of tutorial-0, tutorial-1, etc... Thus in our example we would call it tutorial-0.md. Any successive sections should be labeled accordingly in the file name
+
+The assets folder will contain all media (images, videos, files, etc...) that will be included and referenced from within the tutorial.
 
 That being said, tutorials will be written in [Markdown](https://www.google.com/url?q=https://daringfireball.net/projects/markdown/&sa=D&ust=1452531853765000&usg=AFQjCNHSecP_CktQ4lwYBAL8fOWhN5hVtg). Markdown will make formatting much easier. It is very easy to learn and provides a quick way of creating content. This also explains the .md file extension from above.
 
