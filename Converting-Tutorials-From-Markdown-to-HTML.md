@@ -8,4 +8,4 @@ cd ./util
 bash build_tutorial.sh
 ```
 
-You can then directly copy the HTML wherever it is needed.
+You can then find the tutorial's corresponding HTML files found under the `util/build/_site` directory. You can then directly copy the HTML wherever it is needed.
