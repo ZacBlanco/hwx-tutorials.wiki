@@ -8,9 +8,9 @@ Before merging a pull requests you should look over at minimum the items on this
 
 - Is the contribution free of typos?
 - Does it follow all of the tutorial guidelines outlined in the [Contributing Tutorials Guide](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Writing-and-Contributing-a-Tutorial)?
-- If it is an update to a newer version, has it been moved to the appropriate folder?
+- If it is an update of an old tutorial. Is this pull request being merged to the correct branch?
 - Has the user updated any necessary README files?
-- Are all images placed and named correctly within the repository/tutorial folder?
+- Are all images placed and named correctly within the `/assets` folder?
 
 If you've said **yes** to all of the above questions on the list, then you can go ahead and merge the pull request.
 
