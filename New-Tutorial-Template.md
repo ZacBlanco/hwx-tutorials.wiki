@@ -3,7 +3,7 @@
 
 {Introductory Paragraph}
 
-## Ore-Requisites
+## Pre-Requisites
 
 ## Outline
 
