@@ -22,7 +22,20 @@ See the [wiki page](https://github.com/ZacBlanco/hwx-tutorials/wiki/New-Tutorial
 | bold| `**bold text**`| **bold text** |
 | italics | `_italicized_` | _italicized_ |
 
-#### Headings
+#### Inline code
+
+Sometimes we want \`to inline our code\` to make it more readable.
+
+Sometimes we want `to inline our code` to make it more readable.
+
+Surround your code with three backticks ``` to get code blocks.
+
+```
+Sometimes we want code blocks
+```
+
+
+### Headings
 
 `# H1`
 
