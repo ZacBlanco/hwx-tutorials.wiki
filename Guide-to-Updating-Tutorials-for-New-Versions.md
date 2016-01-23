@@ -8,7 +8,7 @@ I want to outline a few cases for updating the tutorials for newer versions of H
 - [Tutorial is part of an old hdp/hdf branch](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-in-an-old-branch) (i.e. `hdp-2.1`)
 - [Tutorial is brand new](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-brand-new)
 
-### Case: Tutorial in a main branch
+### Case: Tutorial is in a main branch
 
 If the above is the case, then the only action that needs to be taken is to simply update the tutorial that is already in the main branch and make the pull request against the main hdp/hdf branch
 
