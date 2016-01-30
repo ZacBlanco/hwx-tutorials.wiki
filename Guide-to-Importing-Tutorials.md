@@ -19,7 +19,7 @@ Importing tutorials from the Hortonworks site (or anywhere) can be a bit finicky
 
 If you haven't already, **create an issue** for the tutorial you're about to import and make sure you tag it with the "import tutorial" tag.
 
-Next, you're going to want to **create a branch** for your tutorial. Make sure to create the branch off of `(master)` to ensure you're getting the right tutorials.
+Next, you're going to want to **create a branch** for your tutorial. Make sure to create the branch off of `hdp`/`hdf` (or other branch depending on tutorial) to ensure you're getting the right tutorials.
 
 ### Step 1 - Copying the HTML
 
