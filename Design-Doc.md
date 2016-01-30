@@ -55,7 +55,7 @@ Also in the name of directory structuring and usability, I think that every semi
 Consider a few things and discuss
 
 *   Will the repository be public or private? Best way to encourage users to contribute?
-*   We want them on our site - but GitHub makes contributions very, very convenient.
+*   We should encourage users to use HW site - but GitHub makes contributions very, very convenient.
 *   Do we recycle the “hortonworks/hadoop-tutorials” repository?
 *   Or should we start fresh and leave that one in-tact...thinking “hortonworks/tutorials” instead maybe?
 *   Other thoughts/ideas?
